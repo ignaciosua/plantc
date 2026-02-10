@@ -1,0 +1,6 @@
+plant_sim
+*.o
+*.log
+*.tmp
+.DS_Store
+
